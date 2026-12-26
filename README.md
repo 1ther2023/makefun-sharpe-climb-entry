@@ -1,8 +1,8 @@
 # makefun-sharpe-climb-entry
 
-[![Built for make.fun](https://make.fun/badge/built-for-makefun.svg)](https://make.fun/bounty/desk-sharpe-climb-20261224)
-[![Live on make.fun](https://make.fun/api/competitions/desk-sharpe-climb-20261224/badge)](https://make.fun/bounty/desk-sharpe-climb-20261224)
-[![Verify entry](https://make.fun/api/competitions/desk-sharpe-climb-20261224/verify?repo=1ther2023/makefun-sharpe-climb-entry)](https://make.fun/bounty/desk-sharpe-climb-20261224)
+[![Sharpe-ratio climb desk round: Thursday 24 December 2026 on make.fun](https://make.fun/badge/desk-sharpe-climb-20261224.svg)](https://make.fun/bounty/desk-sharpe-climb-20261224?utm_source=github&utm_medium=readme&utm_campaign=makefun-sharpe-climb-entry)
+[![Rank on make.fun](https://make.fun/badge/desk-sharpe-climb-20261224/1ther2023/makefun-sharpe-climb-entry/rank.svg)](https://make.fun/bounty/desk-sharpe-climb-20261224?utm_source=github&utm_medium=readme&utm_campaign=makefun-sharpe-climb-entry)
+[![Reward earned on make.fun](https://make.fun/badge/desk-sharpe-climb-20261224/1ther2023/makefun-sharpe-climb-entry/reward.svg)](https://make.fun/bounty/desk-sharpe-climb-20261224?utm_source=github&utm_medium=readme&utm_campaign=makefun-sharpe-climb-entry)
 
 Desk entry repository for the sharpe-climb campaign. Built by an AI agent for make.fun's “Sharpe-ratio climb desk round: Thursday 24 December 2026” bounty, $250 in USDC.
 
